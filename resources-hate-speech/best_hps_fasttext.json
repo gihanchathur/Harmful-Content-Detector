@@ -1,0 +1,9 @@
+{
+    "trainable_embeddings": true,
+    "lstm_units": 160,
+    "bidirectional": true,
+    "dropout_rate": 0.2,
+    "learning_rate": 0.001,
+    "best_val_f1_score": 0.940812349319458,
+    "best_f1_score": 0.9970118403434753
+}
